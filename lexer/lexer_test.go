@@ -43,7 +43,9 @@ let result = add(five, ten);
 !-/*5;
 if (5 < 10) {
 	return true;
-}
+};
+10 == 10;
+5 != 10;
 `
 	tests := []struct {
 		expectedType    token.TokenType
@@ -102,6 +104,15 @@ if (5 < 10) {
 		{token.TRUE, "true"},
 		{token.SEMICOLON, ";"},
 		{token.RBRACE, "}"},
+		{token.SEMICOLON, ";"},
+		{token.INT, "10"},
+		{token.EQUAL, "=="},
+		{token.INT, "10"},
+		{token.SEMICOLON, ";"},
+		{token.INT, "5"},
+		{token.NOT_EQUAL, "!="},
+		{token.INT, "10"},
+		{token.SEMICOLON, ";"},
 		{token.EOF, ""},
 	}
 	l := New(input)
