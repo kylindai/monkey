@@ -20,5 +20,16 @@
                 "-test.v"
             ]
         },
+        {
+            "name": "parser_test",
+            "type": "go",
+            "request": "launch",
+            "mode": "test",
+            "program": "${workspaceFolder}/parser",
+            "args": [
+                "-test.run", "TestLetStatements",
+                "-test.v"
+            ]
+        },
     ]
 }
