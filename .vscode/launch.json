@@ -60,7 +60,18 @@
             "mode": "test",
             "program": "${workspaceFolder}/parser",
             "args": [
-                "-test.run", "TestParsePrefixExpression",
+                "-test.run", "TestParsingPrefixExpression",
+                "-test.v"
+            ]
+        },
+        {
+            "name": "parser_test5",
+            "type": "go",
+            "request": "launch",
+            "mode": "test",
+            "program": "${workspaceFolder}/parser",
+            "args": [
+                "-test.run", "TestParsingInfixExpression",
                 "-test.v"
             ]
         },
